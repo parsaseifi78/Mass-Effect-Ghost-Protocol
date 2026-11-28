@@ -19,13 +19,11 @@ The original Resurrection project remains available at [Mass Effect Infiltrator:
 
 ---
 
-## Install
+## Download
 
-1. Download Apk from https://drive.google.com/file/d/1r4a6yiNWRqYWF1PaN7qm6IDBrYnLnN2A/view?usp=drivesdk to the device.
-3. Open it and install. The package is `com.ghost.protocol`, so it can sit beside the Resurrection build.
-4. Launch **Ghost Protocol**. No account, network connection, or EA Online dependency is required.
+https://drive.google.com/file/d/1B48eqhmI9yWdQLHYKTdkFbZ6CSqxsZMI/view?usp=drivesdk
 
-Current build line: **v7.25.0**, `versionCode 166`.
+Current build line: **v7.30.0**, `versionCode 171`.
 
 ---
 
