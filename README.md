@@ -3,7 +3,7 @@
 **A fan-made 3D sequel to *Mass Effect Infiltrator: Resurrection*.**
 
 Presented with love by **Parsa Seifi**.
-
+![Image description](images/my-picture.png)
 Repository: https://github.com/parsaseifi78/Mass-Effect-Ghost-Protocol
 
 > [!IMPORTANT]
