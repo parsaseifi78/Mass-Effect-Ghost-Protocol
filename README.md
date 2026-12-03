@@ -22,7 +22,7 @@ The original Resurrection project remains available at [Mass Effect Infiltrator:
 
 ## Download
 
-https://drive.google.com/file/d/1V9gZZgT3yieo5_VtJSLQskCt-9ajZkY1/view?usp=drivesdk
+https://drive.google.com/file/d/1F104n2pIlsT9gle9PdYWMS0LGBwceBid/view?usp=drivesdk
 
 Current build line: **v7.31.0**, `versionCode 172`.
 
