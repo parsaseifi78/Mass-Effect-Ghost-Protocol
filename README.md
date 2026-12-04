@@ -28,30 +28,6 @@ Current build line: **v7.31.0**, `versionCode 172`.
 
 ---
 
-## Build from source
-
-```sh
-bash tools/build_apk.sh "/sdcard/Download/Ghost Protocol/GhostProtocolLocal.apk"
-```
-
-Run the headless checks:
-
-```sh
-node --check game3d/game.js
-node --check game3d/test.js
-(cd game3d && node test.js)
-```
-
-The Android shell is assembled from `apk_app/smali`, packages `apk_app/assets`, and signs with the project key. The shipped `apk_app/assets/game.js` is copied from `game3d/game.js` before each release build. The signing keystore is intentionally not included; place your own `keys/game2d.jks` locally before building.
-
----
-
-## Project page
-
-The self-contained GitHub Pages landing page is [`index.html`](index.html). Enable GitHub Pages for the `main` branch root to publish it.
-
----
-
 ## Credits
 
 **Mass Effect: Ghost Protocol**
